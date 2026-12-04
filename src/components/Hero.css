@@ -1,0 +1,338 @@
+.hero {
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  padding: 100px 0 90px 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+
+  color: #ffffff;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.hero-content {
+  width: 50%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* 1. Largura total para conter a linha esticada */
+.apresentacao {
+  width: 80%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  padding-bottom: 20px;
+}
+
+.apresentacao,
+.apresentacao p,
+.apresentacao span {
+  font-size: 12px;
+}
+
+/* 2. Container em Flexbox + 100% de largura */
+.circulos {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%; 
+  color: var(--text-color-secondary);
+  letter-spacing: 2px;
+  line-height: 1.9;
+}
+
+/* 3. A linha agora expande corretamente */
+.linha-decorativa {
+  flex: 1;
+  height: 2px;
+  background-color: rgba(221, 218, 218, 0.17);
+  margin-left: 8px;
+}
+
+.circulo {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  box-shadow: 1px 1px 20px #ff9d00, 0 0 26px rgba(255, 149, 0, 0.6);
+  animation: pulse-online 2s infinite ease-in-out;
+}
+
+@keyframes pulse-online {
+  0% {
+    box-shadow: 0 0 4px #ff7700, 0 0 8px rgba(255, 132, 0, 0.4);
+    opacity: 0.8;
+  }
+  50% {
+    box-shadow: 0 0 12px #ff7700, 0 0 24px rgba(255, 132, 0, 0.4);
+    opacity: 1;
+  }
+  100% {
+    box-shadow: 0 0 4px #ff7700, 0 0 8px rgba(255, 132, 0, 0.4);
+    opacity: 0.8;
+  }
+}
+
+.hero-content h1 {
+  font-size: 140px;
+  color: var(--text-color);
+  margin-bottom: 16px;
+  letter-spacing: -4px;
+  line-height: 0.9;
+  padding-bottom: 20px;
+}
+
+.hero p {
+  font-size: 13px;
+  color: var(--text-color-secondary);
+}
+
+.hero-content span {
+  font-weight: 700;
+}
+
+.hero-content .tech-stack {
+  font-size: 13px;
+  color: white;
+  letter-spacing: 1px;
+  margin-top: 4px;
+  margin-bottom: 24px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 30px;
+}
+.ponto-final{
+
+}
+#projects {
+  color: black;
+  background-color: var(--primary-color);
+  border-radius: 50px;
+}
+
+/* Container do Botão GitHub */
+#github-btn {
+  background-color: transparent !important;
+  border: 1px solid rgba(128, 128, 128, 0.644) !important;
+  border-radius: 50px;
+ 
+}
+#github-btn span {
+  color: white !important;
+}
+#github-btn svg {
+  color: white!important;
+  stroke: white!important;
+}
+
+/* Opcional: efeito Hover para trocar a cor ao passar o mouse */
+#github-btn:hover span,
+#github-btn:hover svg {
+  color: var(--primary-color) !important;
+  stroke: var(--primary-color) !important;
+}
+
+
+
+.sobre-nome {
+  color: #8A8A94;
+}
+/* Card de Código */
+
+
+
+
+/* Card de código animado */
+
+/* Card de código animado */
+.code-card {
+  background-color: transparent;
+
+  border-radius: 8px;
+  padding: 24px;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 14px;
+  line-height: 2.2;
+  color: #e6e6e6;
+  width: fit-content;
+
+  position: absolute;
+  right: 0;
+  bottom:80px;
+  display: flex;
+  gap: 20px;
+}
+
+
+/* Coluna das numerações (01, 02...) - Branco Escuro / Acinzentado */
+.line-number-col {
+  display: flex;
+  flex-direction: column;
+  color: #8a8a8a; /* Branco escuro */
+  user-select: none;
+}
+
+/* Área de digitação do Typewriter */
+.code-content {
+  color: #e6e6e6;
+  white-space: pre-wrap;
+}
+
+/* Espaçamento sutil entre spans */
+.code-content span {
+  margin-right: 2px;
+}
+
+/* Palavra-chave 'const' em Laranja */
+.keyword {
+  color: #ff7700; /* Laranja */
+  margin-right: 6px;
+}
+
+/* Nome da variável e das propriedades (name, focus, available) */
+.variable,
+.property {
+  color: var(--text-color-secondary);
+}
+
+/* Valores em texto entre aspas */
+.string {
+  color: #ffffff;
+}
+
+/* Valor booleano (true) */
+.boolean {
+  color: var(--primary-color);
+}
+
+/* Pontuações (chaves {}, dois-pontos : e vírgulas ,) com a mesma cor das propriedades */
+.punctuation {
+  color: var(--text-color-secondary);
+}
+
+/* Cursor de digitação */
+.Typewriter__cursor {
+  color: #ff7700;
+  font-weight: bold;
+}/* ==========================================================================
+   RESPONSIVIDADE (Desktop Pequeno, Tablet e Celular)
+   ========================================================================== */
+
+/* 1. DESKTOP PEQUENO / LAPTOPS (Até 1200px) */
+@media (max-width: 1200px) {
+  .hero-content {
+    width: 55%;
+  }
+
+  .hero-content h1 {
+    font-size: 90px;
+  }
+
+  .code-card {
+    font-size: 13px;
+    padding: 18px;
+    bottom: 40px;
+  }
+}
+
+/* 2. TABLETS (Até 992px) - Mudança para layout vertical */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    padding: 80px 20px 60px 20px;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .apresentacao {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 80px;
+    line-height: 1;
+  }
+
+  /* Transforma o card de código em elemento relativo abaixo do texto */
+  .code-card {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* 3. CELULARES EM MODO PAISAGEM / TABLETS PEQUENOS (Até 768px) */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 16px 40px 16px;
+  }
+
+  .hero-content h1 {
+    font-size: 56px;
+    letter-spacing: -2px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .hero-buttons button,
+  .hero-buttons a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .code-card {
+    padding: 16px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+}
+
+/* 4. CELULARES (Até 480px) */
+@media (max-width: 480px) {
+  .header{
+
+  }
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .circulos {
+    letter-spacing: 1px;
+  }
+
+  .linha-decorativa {
+    margin-left: 4px;
+  }
+
+  .code-card {
+    gap: 10px;
+    padding: 12px;
+    font-size: 11px;
+    overflow-x: auto; /* Permite scroll se o código não couber */
+  }
+
+  .line-number-col {
+    display: none; /* Esconde os números das linhas para economizar espaço em telas muito pequenas */
+  }
+}

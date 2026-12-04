@@ -1,0 +1,36 @@
+/* Estilo Base Global dos Botões */
+.btn-base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+
+}
+
+/* Força TODOS os textos e spans dentro do botão a ficarem BRANCOS */
+.btn-base,
+.btn-base span,
+.btn-base a {
+color: black;
+}
+
+/* Força TODOS os ícones SVG dentro dos botões a ficarem BRANCOS */
+.btn-base svg {
+  stroke: black;
+  color:black;
+}
+
+/* Efeito Hover */
+.btn-base:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}

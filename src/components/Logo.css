@@ -1,0 +1,47 @@
+.brand-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.brand-svg {
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.15;
+}
+
+/* Nome Principal */
+.brand-name {
+  font-family: 'JetBrains Mono', monospace, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+/* Sobrenome com destaque no laranja do seu SVG (#ee6c02) */
+.brand-name span {
+  color: #ee6c02;
+}
+
+/* Cargo / Especialidade */
+.brand-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  color: #a1a1aa;
+  letter-spacing: 0.3px;
+  margin-top: 2px;
+}
+
+
+
+
+

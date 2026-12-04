@@ -1,0 +1,29 @@
+.main-container {
+  margin: 0 auto; /* Centraliza o conteúdo */
+  width: 100%;
+  max-width: 1200px;
+  box-sizing: border-box;
+  
+  /* 1. ADICIONE ESSA LINHA: Garante respiro lateral mínimo em qualquer tela */
+  padding: 0 20px; 
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+}
+
+/* 2. AJUSTE PARA NOTEBOOKS (como o seu Acer Aspire 3) */
+@media (min-width: 768px) and (max-width: 1280px) {
+  .main-container {
+    /* Em telas de notebook, aumenta um pouco o respiro lateral */
+    padding: 0 32px; 
+  }
+}
+
+/* 3. AJUSTE PARA CELULARES */
+@media (max-width: 767px) {
+  .main-container {
+    padding: 0 16px; /* Espaço ideal para telas pequenas */
+  }
+}

@@ -1,0 +1,119 @@
+
+.base h1{
+      font-size: 42px;
+  font-weight: 500;
+  margin-left: 50px;
+}
+.projeto-container{
+    width: 100%;
+    height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:20px;
+padding: 100px 0 100px 0;
+
+}
+.card {
+  width: 360px;
+  /* Usamos min-height ou height automático para evitar transbordo de conteúdo */
+  min-height: 420px; 
+ 
+  overflow: hidden; /* Garante que a imagem não saia das bordas arredondadas */
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  /* --- Efeito Vidro (Glassmorphism Dark) --- */
+  background: rgba(18, 18, 20, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  
+  /* Transição suave para o efeito de Hover */
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  color: var(--text-color-primary);
+  padding-bottom: 16px;
+}
+
+/* Efeito ao passar o mouse */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Área de Imagem/Header */
+.img {
+  width: 100%;
+  height: 180px; /* Altura proporcional */
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Caso coloque uma tag <img> dentro de <div className="img"> */
+.img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Container de Textos */
+.info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px 20px 8px 20px;
+  box-sizing: border-box;
+}
+
+.info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: var(--text-color-primary);
+}
+
+.info p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-color-secondary);
+  margin: 0;
+}
+
+/* Container das Tecnologias/Tags */
+.tec {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap; /* Caso haja muitas tecnologias, elas quebram linha elegantemente */
+  gap: 6px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Badges de Tecnologia */
+.campo {
+  padding: 4px 10px;
+  border: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-color-secondary);
+  font-size: 11px;
+  font-weight: 500;
+
+  backdrop-filter: blur(4px);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.campo:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--text-color-primary);

@@ -1,0 +1,106 @@
+.skills {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+ 
+  gap: 20px;
+  border-top: 1px solid var(--border-color);
+      padding: 40px 0 100px 0;
+}
+
+.titulo {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.linha-decorativa {
+  width: 30px;
+  flex-shrink: 0;
+  height: 1px;
+  background-color: rgba(221, 218, 218, 0.17);
+}
+
+.skills h1 {
+  font-size: 42px;
+  font-weight: 500;
+  margin-left: 50px;
+}
+
+/* Container principal em 2 colunas */
+.container-tecnologia {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  align-items: start;
+  justify-items: center;
+  padding: 50px 0 100px 0;
+}
+
+.tecnologias {
+  width:100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+/* Estado padrão do botão */
+.skill-header {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--border-color);
+  background-color: transparent;
+  color: var(--text-color-secondary);
+  font-size: 14px;
+  padding: 14px 20px;
+  font-family: 'JetBrains Mono', monospace;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.skill-header:hover {
+  border-color: #ff77009b;
+  color: #fdf9f7ef;
+}
+
+/* Estado Pressionado / Ativo (Cor Mantida no Clique) */
+.skill-header.active {
+  background-color: rgba(255, 119, 0, 0.15);
+  border-color: #ff7700;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 119, 0, 0.25);
+}
+
+/* Sub-lista de skills que expande */
+.skill-body {
+  width: 80%;
+  padding: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+
+
+
+.components p {
+  color: var(--text-color-secondary);
+  font-size: 12px;
+  margin: 0;
+  padding: 6px 12px;
+}
+.components p:hover{
+    color: white;
+}

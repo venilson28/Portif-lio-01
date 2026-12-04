@@ -1,0 +1,95 @@
+/* Container do topo no fluxo normal da página */
+.header-container {
+  width: 100%;
+  height: 90px;
+   max-width: 1200px;
+  background-color: transparent;
+  border-bottom: 1px ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.085);
+}
+
+/* Alinhamento interno travado na mesma largura das seções */
+.header-content {
+  width: 100%;
+
+  margin: 0 auto;
+
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ 
+  
+}
+
+span {
+  color: var(--primary-color);
+  font-family: var(--font-code);
+}
+
+/* Container do lado direito (Nav + Botão) */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text-color-secondary);
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+  transition: color 0.2s ease;
+}
+
+nav ul li a:hover {
+  color: var(--text-color);
+
+}
+
+/* Botão Fale Comigo */
+.btn-fale-comigo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 22px;
+  background-color: transparent;
+  font-family: 'JetBrains Mono', monospace;
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.315);
+  cursor: pointer;
+  font-size: 11px;
+  transition: all 0.3s ease;
+  border-radius: 50px;
+}
+
+
+
+.btn-fale-comigo .btn-icon {
+  color: var(--primary-color);
+  stroke-width: 1.2;
+}
+
+
+
+/* Nome da marca */
+.nome {
+  color: var(--primary-color);
+}
+.btn-fale-comigo:hover  >.nome,
+.btn-fale-comigo:hover > .btn-icon{
+  color: white;
+}

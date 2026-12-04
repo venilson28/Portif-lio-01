@@ -1,0 +1,239 @@
+.base {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+
+    flex-direction: column;
+    border-top: 1px solid var(--border-color);
+    padding: 40px 0 100px 0;
+}
+
+
+.titulo {
+    width: fit-content;
+    width: 17%;
+    /* Permite o container crescer para caber o texto */
+    height: auto;
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    white-space: nowrap;
+    /* Evita que o texto "um pouco sobre mim" quebre linha */
+
+    margin: 50px 0 20px  0;
+}
+
+.titulo p {
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.linha-decorativa {
+    width: 30px;
+    /* Define o tamanho fixo exato do traço traçado */
+    flex-shrink: 0;
+    /* Impede a linha de encolher caso falte espaço */
+    height: 1px;
+    background-color: rgba(221, 218, 218, 0.17);
+}
+
+.sobreMim {
+    width: 100%;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: transparent;
+    gap: 30px;
+
+
+
+}
+
+.sobreMim .span-sub {
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.text {
+    width:55%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-direction: column;
+
+}
+.text h1{
+    font-size: 42px;
+        margin-left: 50px;
+          font-weight:500;
+}
+.text h2 {
+    line-height: 1.4;
+    font-size: 32px;
+    font-weight:500;
+    padding-left:90px;
+}
+
+.sub-text {
+    width: 45%;
+
+    display: flex;
+    align-items: start;
+    justify-content: flex-end;
+
+
+}
+
+.mais-sobre-mim {
+
+    width: 55%;
+    height: auto;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+ 
+
+
+}
+
+.sub-text p {
+    font-size: 13px;
+    color: var(--text-color-secondary);
+    line-height: 1.6;
+}
+.sub-text a {
+    font-size: 13px;
+    text-decoration: none;
+    color: var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+    padding-bottom: 4px;
+    transition: all 0.2s ease;
+
+    /* --- Correção para alinhar o ícone com o texto --- */
+    display: inline-flex;  /* Faz o link ser flexível sem quebrar o bloco */
+    align-items: center;   /* Centraliza o ícone verticalmente com o texto */
+    gap: 6px;              /* Dá um espaço sutil entre a palavra e a seta */
+}
+
+/* Garante que o span interno não force a quebra de linha */
+.sub-text a span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.sub-text a:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+/* ==========================================================================
+   RESPONSIVIDADE - SEÇÃO SOBRE MIM
+   ========================================================================== */
+
+/* 1. DESKTOP PEQUENO / LAPTOPS (Até 1200px) */
+@media (max-width: 1200px) {
+  .titulo {
+    width: auto; /* Remove a largura fixa de 17% que quebra o layout */
+  }
+
+  .text h1 {
+    font-size: 36px;
+    margin-left: 20px;
+  }
+
+  .text h2 {
+    font-size: 26px;
+    padding-left: 40px;
+  }
+
+  .text,
+  .mais-sobre-mim {
+    width: 50%;
+  }
+
+  .sub-text {
+    width: 50%;
+  }
+}
+
+/* 2. TABLETS (Até 992px) - Mudança de layout para 1 coluna */
+@media (max-width: 992px) {
+  .base {
+    padding: 30px 0 60px 0;
+  }
+
+  .sobreMim {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .text,
+  .sub-text,
+  .mais-sobre-mim {
+    width: 100%;
+  }
+
+  .text h1 {
+    margin-left: 0;
+    font-size: 32px;
+  }
+
+  .text h2 {
+    padding-left: 0;
+    font-size: 24px;
+  }
+
+  .sub-text {
+    justify-content: flex-start;
+  }
+}
+
+/* 3. CELULARES (Até 768px) */
+@media (max-width: 768px) {
+  .titulo {
+    margin: 30px 0 20px 0;
+  }
+
+  .text {
+    gap: 30px;
+  }
+
+  .text h1 {
+    font-size: 26px;
+  }
+
+  .text h2 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .sub-text p,
+  .sub-text a {
+    font-size: 14px; /* Ajustado para melhor leitura no mobile */
+  }
+}
+
+/* 4. CELULARES PEQUENOS (Até 480px) */
+@media (max-width: 480px) {
+  .text h1 {
+    font-size: 22px;
+  }
+
+  .text h2 {
+    font-size: 18px;
+  }
+
+  .titulo p {
+    font-size: 11px;
+  }
+}
